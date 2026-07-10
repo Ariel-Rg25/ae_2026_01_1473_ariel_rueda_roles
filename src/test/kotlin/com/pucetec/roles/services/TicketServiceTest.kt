@@ -26,10 +26,6 @@ import org.mockito.junit.jupiter.MockitoExtension
 import java.time.LocalDateTime
 import java.util.Optional
 
-/**
- * Cobertura 100% (líneas y ramas) del service que orquesta entrada/salida con DOS repositorios.
- * Hay un test por cada camino: feliz + cada rama de error.
- */
 @ExtendWith(MockitoExtension::class)
 class TicketServiceTest {
 
@@ -42,7 +38,6 @@ class TicketServiceTest {
     @InjectMocks
     private lateinit var ticketService: TicketService
 
-    // ───────────────────────────── ENTRADA ─────────────────────────────
 
     @Test
     fun `registerEntry ocupa el espacio y crea el ticket en el camino feliz`() {
@@ -94,8 +89,6 @@ class TicketServiceTest {
             ticketService.registerEntry(request)
         }
     }
-
-    // ───────────────────────────── SALIDA ─────────────────────────────
 
     @Test
     fun `registerExit cierra el ticket y libera el espacio en el camino feliz`() {

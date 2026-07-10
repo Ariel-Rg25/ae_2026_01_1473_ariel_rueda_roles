@@ -5,12 +5,6 @@ import org.springframework.http.ResponseEntity
 import org.springframework.web.bind.annotation.ExceptionHandler
 import org.springframework.web.bind.annotation.RestControllerAdvice
 
-/**
- * Traduce las excepciones de negocio a códigos HTTP.
- *
- * OJO: los códigos 401 (sin token) y 403 (token sin el rol correcto) NO se manejan aquí:
- * los genera Spring Security en la cadena de filtros, ANTES de llegar a los controllers.
- */
 @RestControllerAdvice
 class GlobalExceptionHandler {
 

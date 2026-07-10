@@ -3,7 +3,7 @@ spring:
     name: parking-roles
 
   datasource:
-    url: jdbc:postgresql://localhost:5432/parkingdb
+    url: jdbc:postgresql://localhost:5434/parkingdb
     username: admin
     password: admin
 
@@ -22,7 +22,7 @@ spring:
           #
           # 👉 En el DEBER (homework_roles.md) reemplazarás esto por el issuer-uri de TU PROPIO
           #    User Pool, para poder crear los grupos ADMIN/USER y hacer autorización por roles.
-          issuer-uri: https://cognito-idp.us-east-1.amazonaws.com/us-east-1_yzwNALI2A
+          issuer-uri: https://cognito-idp.us-east-1.amazonaws.com/us-east-1_swiLlGEsD
 
 server:
   port: 8787

@@ -1,0 +1,329 @@
+{
+  "info": {
+    "_postman_id": "80592951-a5ae-4890-b49f-27e1aa285f5e",
+    "name": "New Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52068627",
+    "_collection_link": "https://go.postman.co/collection/52068627-80592951-a5ae-4890-b49f-27e1aa285f5e?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "New Request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "grant_type",
+              "value": "authorization_code",
+              "type": "text",
+              "uuid": "2c8cbec2-eb23-40d4-a9f4-fc95ce5fb3db"
+            },
+            {
+              "key": "client_id",
+              "value": "4ok06vme6rott8h00pljsj2i27",
+              "type": "text",
+              "uuid": "80b3cdc5-bd96-47fa-98cf-3cb597d91c1a"
+            },
+            {
+              "key": "client_secret",
+              "value": "1j6bb82rkqaqujss1g8mpd5h749sue6rcinorcmniief178ccv2b",
+              "type": "text",
+              "uuid": "f3334d39-3bb2-46d9-ab59-b625e30bfe79"
+            },
+            {
+              "key": "redirect_uri",
+              "value": "https://jwt.io",
+              "type": "text",
+              "uuid": "e3633df8-3317-4390-a488-d0e547664492"
+            },
+            {
+              "key": "code",
+              "value": "8a0f0a36-1965-4c19-995f-346387896001",
+              "type": "text",
+              "uuid": "229f6853-b7e1-4235-9e3a-d0099da8f9ae"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://us-east-1swillgesd.auth.us-east-1.amazoncognito.com/oauth2/token",
+          "protocol": "https",
+          "host": [
+            "us-east-1swillgesd",
+            "auth",
+            "us-east-1",
+            "amazoncognito",
+            "com"
+          ],
+          "path": [
+            "oauth2",
+            "token"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "grant_type",
+              "value": "authorization_code",
+              "type": "text",
+              "uuid": "6413cb3c-ab50-4c1c-9aab-baa428c5d8c6"
+            },
+            {
+              "key": "client_id",
+              "value": "4ok06vme6rott8h00pljsj2i27",
+              "type": "text",
+              "uuid": "52b698b5-d1d1-4f75-a254-c91bcd6f3be9"
+            },
+            {
+              "key": "client_secret",
+              "value": "1j6bb82rkqaqujss1g8mpd5h749sue6rcinorcmniief178ccv2b",
+              "type": "text",
+              "uuid": "0c8fac85-c122-4ab0-b50f-74b838dfae37"
+            },
+            {
+              "key": "redirect_uri",
+              "value": "https://jwt.io",
+              "type": "text",
+              "uuid": "36864ae9-8176-450e-a10b-1e94128287e1"
+            },
+            {
+              "key": "code",
+              "value": "2e374c88-689d-4dcc-b185-97163ea68638",
+              "type": "text",
+              "uuid": "5eaed00b-ff68-45d2-995e-eabba74eaa4d"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://us-east-1swillgesd.auth.us-east-1.amazoncognito.com/oauth2/token",
+          "protocol": "https",
+          "host": [
+            "us-east-1swillgesd",
+            "auth",
+            "us-east-1",
+            "amazoncognito",
+            "com"
+          ],
+          "path": [
+            "oauth2",
+            "token"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8787/parking-spaces/available",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8787",
+          "path": [
+            "parking-spaces",
+            "available"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"code\": \"A1\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8787/parking-spaces",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8787",
+          "path": [
+            "parking-spaces"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJraWQiOiJQcnpqL2pkTUlyNnBUeHNKc1poMEhyejYzMHg4NTVLQ2x2RVR2RmFrci9nPSIsImFsZyI6IlJTMjU2In0.eyJzdWIiOiJkNGM4ZTRjOC00MDgxLTcwNjItNTE0My1lODIzNDNjYTEwOWUiLCJjb2duaXRvOmdyb3VwcyI6WyJVU0VSUyJdLCJpc3MiOiJodHRwczovL2NvZ25pdG8taWRwLnVzLWVhc3QtMS5hbWF6b25hd3MuY29tL3VzLWVhc3QtMV9zd2lMbEdFc0QiLCJ2ZXJzaW9uIjoyLCJjbGllbnRfaWQiOiI0b2swNnZtZTZyb3R0OGgwMHBsanNqMmkyNyIsIm9yaWdpbl9qdGkiOiJiODhhNzRkZS0wYjM4LTRlNDEtODEyNi03ZTY0NDM1N2M2MmYiLCJ0b2tlbl91c2UiOiJhY2Nlc3MiLCJzY29wZSI6InBob25lIG9wZW5pZCBlbWFpbCIsImF1dGhfdGltZSI6MTc4MzY1MzI3NCwiZXhwIjoxNzgzNjU2ODc0LCJpYXQiOjE3ODM2NTMyNzQsImp0aSI6IjIwZWZiODViLWVkYzMtNGU1Mi05MzVlLTY2MzNiYTE4OTMzMyIsInVzZXJuYW1lIjoiZDRjOGU0YzgtNDA4MS03MDYyLTUxNDMtZTgyMzQzY2ExMDllIn0.mU6n2uWDbxPzIyEauY6nd1LImLd-X8KHtDYiDdf4IQ1Hb7rPNIhZqY3OFRgUBOGIiVefR-kybc0mTc5JamlQL_Wc5OsVUVw7dXfcXo4FN4NcC0WKEO6Nj0pgOZqmfwB_xIwMydvRiHRcwsk2-C2zvGHjnMX8nV1jG9JXMZ7URNl7VLAwGIK9hLOL78KstcTHPfGdF9N9X8n8DX5pFf8cnJp9ifiXxISCNsO5ULUdwOnGZSKZV7EKr1ACQt9eAia1g1fOM77c-sMg5UNNnL7tMu_BuiXylDQclry6LLzCW1rtgp601sEPwxn6T-2tRlIIc8j9LxgVIApzq7qWlI6Miw",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"code\": \"A1\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8787/parking-spaces",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8787",
+          "path": [
+            "parking-spaces"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJraWQiOiJQcnpqL2pkTUlyNnBUeHNKc1poMEhyejYzMHg4NTVLQ2x2RVR2RmFrci9nPSIsImFsZyI6IlJTMjU2In0.eyJzdWIiOiJmNDk4NjQzOC01MGIxLTcwZTYtNDc3NS1mMjI1MGI0NTlkZjQiLCJjb2duaXRvOmdyb3VwcyI6WyJBRE1JTiJdLCJpc3MiOiJodHRwczovL2NvZ25pdG8taWRwLnVzLWVhc3QtMS5hbWF6b25hd3MuY29tL3VzLWVhc3QtMV9zd2lMbEdFc0QiLCJ2ZXJzaW9uIjoyLCJjbGllbnRfaWQiOiI0b2swNnZtZTZyb3R0OGgwMHBsanNqMmkyNyIsIm9yaWdpbl9qdGkiOiJjYWY5MDFmYy0yMGE0LTQ3MTItYWY2MS05NTE0NzZlM2ExMjEiLCJldmVudF9pZCI6ImMzMTI2NDhiLWNmMDctNGE1OC04MTFjLWFhMjJjNzQ0MGUzMyIsInRva2VuX3VzZSI6ImFjY2VzcyIsInNjb3BlIjoicGhvbmUgb3BlbmlkIGVtYWlsIiwiYXV0aF90aW1lIjoxNzgzNjUxNTg2LCJleHAiOjE3ODM2NTUxODYsImlhdCI6MTc4MzY1MTU4NiwianRpIjoiYzg4MjU4NTYtZWYwNi00ZjQ0LThmYmQtMDgwMGRhMmVlOGI3IiwidXNlcm5hbWUiOiJmNDk4NjQzOC01MGIxLTcwZTYtNDc3NS1mMjI1MGI0NTlkZjQifQ.Nzq9LlYw1f8_cKjyVN8Fg0eQMignNyGbMFxETH7ioYcoa-9zhMLX8jVk3uJ-I8tHT8_ek_qG5U4rUETfbFY3wZTvTeyQxNIUMX6ZOEvt7052RY-ZxakCzcEjJrBAuYwc0HRJ50alyovJOLNx0vtNMedpIvEj3Tg0c_0FQotyyChuxJNwamTKm1_ihdKa-X59uxpxUr0xw58S9vpi7xTVQeVWtersVh4IojVkHl43VZz3tDZc6Tv7vHnyzThfWr5Ur0Sxy8pFs0qx1cAwxEhnIwFmGDke2_xmRqhnwgriPjgTEaPSJiyuL7npPfQi9HM656zDZ-EXtwFBB7YUm9NbMQ",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"code\": \"A1\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8787/parking-spaces",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8787",
+          "path": [
+            "parking-spaces"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJraWQiOiJQcnpqL2pkTUlyNnBUeHNKc1poMEhyejYzMHg4NTVLQ2x2RVR2RmFrci9nPSIsImFsZyI6IlJTMjU2In0.eyJzdWIiOiJmNDk4NjQzOC01MGIxLTcwZTYtNDc3NS1mMjI1MGI0NTlkZjQiLCJjb2duaXRvOmdyb3VwcyI6WyJBRE1JTiJdLCJpc3MiOiJodHRwczovL2NvZ25pdG8taWRwLnVzLWVhc3QtMS5hbWF6b25hd3MuY29tL3VzLWVhc3QtMV9zd2lMbEdFc0QiLCJ2ZXJzaW9uIjoyLCJjbGllbnRfaWQiOiI0b2swNnZtZTZyb3R0OGgwMHBsanNqMmkyNyIsIm9yaWdpbl9qdGkiOiJjYWY5MDFmYy0yMGE0LTQ3MTItYWY2MS05NTE0NzZlM2ExMjEiLCJldmVudF9pZCI6ImMzMTI2NDhiLWNmMDctNGE1OC04MTFjLWFhMjJjNzQ0MGUzMyIsInRva2VuX3VzZSI6ImFjY2VzcyIsInNjb3BlIjoicGhvbmUgb3BlbmlkIGVtYWlsIiwiYXV0aF90aW1lIjoxNzgzNjUxNTg2LCJleHAiOjE3ODM2NTUxODYsImlhdCI6MTc4MzY1MTU4NiwianRpIjoiYzg4MjU4NTYtZWYwNi00ZjQ0LThmYmQtMDgwMGRhMmVlOGI3IiwidXNlcm5hbWUiOiJmNDk4NjQzOC01MGIxLTcwZTYtNDc3NS1mMjI1MGI0NTlkZjQifQ.Nzq9LlYw1f8_cKjyVN8Fg0eQMignNyGbMFxETH7ioYcoa-9zhMLX8jVk3uJ-I8tHT8_ek_qG5U4rUETfbFY3wZTvTeyQxNIUMX6ZOEvt7052RY-ZxakCzcEjJrBAuYwc0HRJ50alyovJOLNx0vtNMedpIvEj3Tg0c_0FQotyyChuxJNwamTKm1_ihdKa-X59uxpxUr0xw58S9vpi7xTVQeVWtersVh4IojVkHl43VZz3tDZc6Tv7vHnyzThfWr5Ur0Sxy8pFs0qx1cAwxEhnIwFmGDke2_xmRqhnwgriPjgTEaPSJiyuL7npPfQi9HM656zDZ-EXtwFBB7YUm9NbMQ",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"plate\": \"XYZ\", \"parkingSpaceId\": 1}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8787/tickets/entry",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8787",
+          "path": [
+            "tickets",
+            "entry"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJraWQiOiJQcnpqL2pkTUlyNnBUeHNKc1poMEhyejYzMHg4NTVLQ2x2RVR2RmFrci9nPSIsImFsZyI6IlJTMjU2In0.eyJzdWIiOiJkNGM4ZTRjOC00MDgxLTcwNjItNTE0My1lODIzNDNjYTEwOWUiLCJjb2duaXRvOmdyb3VwcyI6WyJVU0VSUyJdLCJpc3MiOiJodHRwczovL2NvZ25pdG8taWRwLnVzLWVhc3QtMS5hbWF6b25hd3MuY29tL3VzLWVhc3QtMV9zd2lMbEdFc0QiLCJ2ZXJzaW9uIjoyLCJjbGllbnRfaWQiOiI0b2swNnZtZTZyb3R0OGgwMHBsanNqMmkyNyIsIm9yaWdpbl9qdGkiOiI3ZjdkODk0Mi0xM2QyLTQxMTktYTQ3OS02Y2UwYjc5ZDM0NmYiLCJ0b2tlbl91c2UiOiJhY2Nlc3MiLCJzY29wZSI6InBob25lIG9wZW5pZCBlbWFpbCIsImF1dGhfdGltZSI6MTc4MzY1NDE0OSwiZXhwIjoxNzgzNjU3NzQ5LCJpYXQiOjE3ODM2NTQxNDksImp0aSI6ImI2ODRkN2M0LTZlZWEtNDIxZi1hYjNiLTA4NDQ5ODVhZDBjZCIsInVzZXJuYW1lIjoiZDRjOGU0YzgtNDA4MS03MDYyLTUxNDMtZTgyMzQzY2ExMDllIn0.rR_dAMjMP3r3D4h_iJYXBQqhuu-QNiCKOIhfVnr_mOTDKfyfRugWc70vGAi2C2MX_3qtDYl58KBYXtL3G3WuGN1ozCXmlTpJeL-rV4kUU_vbHSO6uqd44fZddjCoEael8GQ9XcQFi7ijl2otVesEHYCQuCfPY0bYi22h_qVxlJacinDD4BbriyQ7ojmgJhsNR8rkTw-o0c3Tf1idfNSQJeztNlZINDRcx8-X_0yEcel5CN1fCgmFScDkG5wdBYP3JRhXHjcjs8yqO-qzLjq-tcR-RQpM2ific884phe3zCHBWukOan1XK1_dpsftz_6_cDC9skkdh8-sKU5arLBWNg",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"plate\": \"XYZ\",\r\n    \"parkingSpaceId\": 1\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8787/tickets/entry",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8787",
+          "path": [
+            "tickets",
+            "entry"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

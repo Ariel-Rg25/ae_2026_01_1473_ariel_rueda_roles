@@ -20,7 +20,6 @@ class TicketController(
 
     private val logger = LoggerFactory.getLogger(TicketController::class.java)
 
-    // PRIVADO: requiere token válido. (En el DEBER se restringe SOLO a USER.)
     @PostMapping("/entry")
     @ResponseStatus(HttpStatus.CREATED)
     fun registerEntry(@RequestBody request: EntryRequest): TicketResponse {
@@ -28,7 +27,6 @@ class TicketController(
         return ticketService.registerEntry(request)
     }
 
-    // PRIVADO: requiere token válido. (En el DEBER se restringe SOLO a USER.)
     @PostMapping("/exit")
     fun registerExit(@RequestBody request: ExitRequest): TicketResponse {
         logger.info("Registering exit for ticket ${request.ticketId}")

@@ -10,10 +10,6 @@ import jakarta.persistence.ManyToOne
 import jakarta.persistence.Table
 import java.time.LocalDateTime
 
-/**
- * Tabla 2: ticket de entrada/salida de un vehículo.
- * exitTime es null mientras el auto sigue adentro; se llena al registrar la salida.
- */
 @Entity
 @Table(name = "tickets")
 class Ticket(

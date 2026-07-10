@@ -7,10 +7,6 @@ import jakarta.persistence.GenerationType
 import jakarta.persistence.Id
 import jakarta.persistence.Table
 
-/**
- * Tabla 1: espacio de estacionamiento.
- * Guarda el código del puesto y si está ocupado o no.
- */
 @Entity
 @Table(name = "parking_spaces")
 class ParkingSpace(

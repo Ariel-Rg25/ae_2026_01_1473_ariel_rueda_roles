@@ -20,14 +20,12 @@ class ParkingSpaceController(
 
     private val logger = LoggerFactory.getLogger(ParkingSpaceController::class.java)
 
-    // PÚBLICO: consultar espacios disponibles (regla permitAll en SecurityConfig).
     @GetMapping("/available")
     fun getAvailable(): List<ParkingSpaceResponse> {
         logger.info("Listing available parking spaces")
         return parkingSpaceService.getAvailableSpaces()
     }
 
-    // PRIVADO: requiere token válido. (En el DEBER se restringe SOLO a ADMIN.)
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
     fun createSpace(@RequestBody request: CreateParkingSpaceRequest): ParkingSpaceResponse {
